@@ -2,35 +2,45 @@
   <img src="./assets/arina-terminal-en.gif" width="640" alt="Arina — Full Stack Developer. Пиксельный персонаж и розовые звёзды в тёмном терминале.">
 </p>
 
-## ✧ Обо мне
+## whoami
 
-Делаю веб-приложения и Telegram-ботов. Мне интересны задачи, где за простым действием в интерфейсе скрывается несколько шагов на сервере: оплата, уведомление или возврат.
+Я **Arina**, full-stack разработчица. Создаю веб-приложения и Telegram-ботов: от интерфейса и API до базы данных и фоновых задач. В проектах работала с тестовыми платежами Stripe, вебхуками и обработкой событий через RabbitMQ. Пишу тесты для сценариев, где запросы повторяются, сервисы временно недоступны или заказ нужно отменить. Работала с **LLM и генеративным ИИ**.
 
-### ✧ Технологии
+## ✧ Технологии
+
+
+**Языки и интерфейсы**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-090909?style=flat-square&amp;logo=python&amp;logoColor=D46489" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-090909?style=flat-square&amp;logo=fastapi&amp;logoColor=D46489" alt="FastAPI">
-  <img src="https://img.shields.io/badge/PostgreSQL-090909?style=flat-square&amp;logo=postgresql&amp;logoColor=D46489" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/RabbitMQ-090909?style=flat-square&amp;logo=rabbitmq&amp;logoColor=D46489" alt="RabbitMQ">
-  <img src="https://img.shields.io/badge/TypeScript-090909?style=flat-square&amp;logo=typescript&amp;logoColor=D46489" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Next.js-090909?style=flat-square&amp;logo=nextdotjs&amp;logoColor=D46489" alt="Next.js">
-  <img src="https://img.shields.io/badge/Docker-090909?style=flat-square&amp;logo=docker&amp;logoColor=D46489" alt="Docker">
+  <img height="29" src="https://img.shields.io/badge/Python-090909?style=for-the-badge&amp;logo=python&amp;logoColor=D46489" alt="Python">
+  <img height="29" src="https://img.shields.io/badge/TypeScript-090909?style=for-the-badge&amp;logo=typescript&amp;logoColor=D46489" alt="TypeScript">
+  <img height="29" src="https://img.shields.io/badge/React-090909?style=for-the-badge&amp;logo=react&amp;logoColor=D46489" alt="React">
+  <img height="29" src="https://img.shields.io/badge/Next.js-090909?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=D46489" alt="Next.js">
+  <img height="29" src="https://img.shields.io/badge/C-090909?style=for-the-badge&amp;logo=c&amp;logoColor=D46489" alt="C">
+  <img height="29" src="https://img.shields.io/badge/C%20Sharp-090909?style=for-the-badge" alt="C Sharp">
 </p>
 
-## ✧ Проекты
 
-[![Sirius Food](https://img.shields.io/badge/Sirius%20Food-D46489?style=flat-square)](https://github.com/ArrrinaY/sirius-food-portfolio) **Витрина университетского кафе**<br>
-Промокоды, баллы, оплата в Stripe Sandbox и возвраты через Saga.
+**Backend и данные**
 
-[![Telegram Bot](https://img.shields.io/badge/Telegram%20Bot-D46489?style=flat-square)](https://github.com/ArrrinaY/tech_2026) **Бот знакомств**<br>
-Анкеты, лента и уведомления о совпадениях.
+<p>
+  <img height="29" src="https://img.shields.io/badge/FastAPI-090909?style=for-the-badge&amp;logo=fastapi&amp;logoColor=D46489" alt="FastAPI">
+  <img height="29" src="https://img.shields.io/badge/SQLAlchemy-090909?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=D46489" alt="SQLAlchemy">
+  <img height="29" src="https://img.shields.io/badge/PostgreSQL-090909?style=for-the-badge&amp;logo=postgresql&amp;logoColor=D46489" alt="PostgreSQL">
+  <img height="29" src="https://img.shields.io/badge/Redis-090909?style=for-the-badge&amp;logo=redis&amp;logoColor=D46489" alt="Redis">
+  <img height="29" src="https://img.shields.io/badge/aiogram-090909?style=for-the-badge&amp;logo=telegram&amp;logoColor=D46489" alt="aiogram">
+  <img height="29" src="https://img.shields.io/badge/MinIO-090909?style=for-the-badge&amp;logo=minio&amp;logoColor=D46489" alt="MinIO">
+</p>
 
-[![InternshipService](https://img.shields.io/badge/InternshipService-D46489?style=flat-square)](https://github.com/ArrrinaY/Yamatina/tree/HEAD/Projects/InternshipService) **Проект на C#**
 
-<details>
-<summary>Где посмотреть backend «Сириус.Еды»</summary>
+**Интеграции и инфраструктура**
 
-[Вебхуки Stripe](https://github.com/ArrrinaY/sirius-food-portfolio/blob/main/app/modules/payments/service.py) · [Saga](https://github.com/ArrrinaY/sirius-food-portfolio/blob/main/app/workers/handlers.py) · [Тесты платежей](https://github.com/ArrrinaY/sirius-food-portfolio/blob/main/tests/practice/test_payments.py)
-
-</details>
+<p>
+  <img height="29" src="https://img.shields.io/badge/RabbitMQ-090909?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=D46489" alt="RabbitMQ">
+  <img height="29" src="https://img.shields.io/badge/Celery-090909?style=for-the-badge&amp;logo=celery&amp;logoColor=D46489" alt="Celery">
+  <img height="29" src="https://img.shields.io/badge/Stripe%20Sandbox-090909?style=for-the-badge&amp;logo=stripe&amp;logoColor=D46489" alt="Stripe Sandbox">
+  <img height="29" src="https://img.shields.io/badge/gRPC-090909?style=for-the-badge" alt="gRPC">
+  <img height="29" src="https://img.shields.io/badge/Docker%20Compose-090909?style=for-the-badge&amp;logo=docker&amp;logoColor=D46489" alt="Docker Compose">
+  <img height="29" src="https://img.shields.io/badge/pytest-090909?style=for-the-badge&amp;logo=pytest&amp;logoColor=D46489" alt="pytest">
+  <img height="29" src="https://img.shields.io/badge/HTTPX-090909?style=for-the-badge" alt="HTTPX">
+</p>
