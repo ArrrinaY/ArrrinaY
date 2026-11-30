@@ -6,43 +6,20 @@
 
 Я **Arina**, full-stack разработчица и студентка Университета «Сириус». Разрабатываю веб-приложения и API на Python, работаю с JavaScript-интерфейсами, базами данных и интеграциями. В команде из пяти разработчиков проектировала микросервисный backend маркетплейса и API-контракты между сервисами. Для сервиса записи к психологам подключила MCP-инструменты, через которые AI-клиент может проверить свободные слоты и оформить запись. В команде **AI VK** разрабатывала промпт-шаблоны для рекламы, HR-бренда и презентаций.
 
-
 ## ✧ Технологии
 
+**Интерфейс**
 
-**Языки и интерфейсы**
+![TypeScript](https://img.shields.io/badge/TypeScript-251622?style=for-the-badge) ![React](https://img.shields.io/badge/React-251622?style=for-the-badge) ![Next.js](https://img.shields.io/badge/Next.js-251622?style=for-the-badge)
 
-<p>
-  <img height="29" src="https://img.shields.io/badge/Python-090909?style=for-the-badge&amp;logo=python&amp;logoColor=D46489" alt="Python">
-  <img height="29" src="https://img.shields.io/badge/TypeScript-090909?style=for-the-badge&amp;logo=typescript&amp;logoColor=D46489" alt="TypeScript">
-  <img height="29" src="https://img.shields.io/badge/React-090909?style=for-the-badge&amp;logo=react&amp;logoColor=D46489" alt="React">
-  <img height="29" src="https://img.shields.io/badge/Next.js-090909?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=D46489" alt="Next.js">
-</p>
+**Сервер и данные**
 
+![Python](https://img.shields.io/badge/Python-251622?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-251622?style=for-the-badge) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-251622?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-251622?style=for-the-badge) ![Redis](https://img.shields.io/badge/Redis-251622?style=for-the-badge)
 
-**Backend и данные**
+**Инфраструктура и тесты**
 
-<p>
-  <img height="29" src="https://img.shields.io/badge/FastAPI-090909?style=for-the-badge&amp;logo=fastapi&amp;logoColor=D46489" alt="FastAPI">
-  <img height="29" src="https://img.shields.io/badge/SQLAlchemy-090909?style=for-the-badge&amp;logo=sqlalchemy&amp;logoColor=D46489" alt="SQLAlchemy">
-  <img height="29" src="https://img.shields.io/badge/PostgreSQL-090909?style=for-the-badge&amp;logo=postgresql&amp;logoColor=D46489" alt="PostgreSQL">
-  <img height="29" src="https://img.shields.io/badge/Redis-090909?style=for-the-badge&amp;logo=redis&amp;logoColor=D46489" alt="Redis">
-</p>
-
-
-**Интеграции и инфраструктура**
-
-<p>
-  <img height="29" src="https://img.shields.io/badge/RabbitMQ-090909?style=for-the-badge&amp;logo=rabbitmq&amp;logoColor=D46489" alt="RabbitMQ">
-  <img height="29" src="https://img.shields.io/badge/Celery-090909?style=for-the-badge&amp;logo=celery&amp;logoColor=D46489" alt="Celery">
-  <img height="29" src="https://img.shields.io/badge/Docker%20Compose-090909?style=for-the-badge&amp;logo=docker&amp;logoColor=D46489" alt="Docker Compose">
-  <img height="29" src="https://img.shields.io/badge/pytest-090909?style=for-the-badge&amp;logo=pytest&amp;logoColor=D46489" alt="pytest">
-</p>
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-251622?style=for-the-badge) ![Celery](https://img.shields.io/badge/Celery-251622?style=for-the-badge) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-251622?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-251622?style=for-the-badge)
 
 **AI и нейросети**
 
-<p>
-  <img height="29" src="https://img.shields.io/badge/LLM-090909?style=for-the-badge" alt="LLM">
-  <img height="29" src="https://img.shields.io/badge/MCP-090909?style=for-the-badge" alt="MCP">
-  <img height="29" src="https://img.shields.io/badge/Prompt%20Engineering-D46489?style=for-the-badge" alt="Промпт-инжиниринг">
-</p>
+![LLM](https://img.shields.io/badge/LLM-251622?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-251622?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-251622?style=for-the-badge)
