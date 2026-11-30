@@ -10,16 +10,16 @@
 
 **Интерфейс**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-251622?style=for-the-badge) ![React](https://img.shields.io/badge/React-251622?style=for-the-badge) ![Next.js](https://img.shields.io/badge/Next.js-251622?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-251622?style=for-the-badge&logo=typescript&logoColor=D46489) ![React](https://img.shields.io/badge/React-251622?style=for-the-badge&logo=react&logoColor=D46489) ![Next.js](https://img.shields.io/badge/Next.js-251622?style=for-the-badge&logo=nextdotjs&logoColor=D46489)
 
 **Сервер и данные**
 
-![Python](https://img.shields.io/badge/Python-251622?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-251622?style=for-the-badge) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-251622?style=for-the-badge) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-251622?style=for-the-badge) ![Redis](https://img.shields.io/badge/Redis-251622?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-251622?style=for-the-badge&logo=python&logoColor=D46489) ![FastAPI](https://img.shields.io/badge/FastAPI-251622?style=for-the-badge&logo=fastapi&logoColor=D46489) ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-251622?style=for-the-badge&logo=sqlalchemy&logoColor=D46489) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-251622?style=for-the-badge&logo=postgresql&logoColor=D46489) ![Redis](https://img.shields.io/badge/Redis-251622?style=for-the-badge&logo=redis&logoColor=D46489)
 
 **Инфраструктура и тесты**
 
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-251622?style=for-the-badge) ![Celery](https://img.shields.io/badge/Celery-251622?style=for-the-badge) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-251622?style=for-the-badge) ![pytest](https://img.shields.io/badge/pytest-251622?style=for-the-badge)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-251622?style=for-the-badge&logo=rabbitmq&logoColor=D46489) ![Celery](https://img.shields.io/badge/Celery-251622?style=for-the-badge&logo=celery&logoColor=D46489) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-251622?style=for-the-badge&logo=docker&logoColor=D46489) ![pytest](https://img.shields.io/badge/pytest-251622?style=for-the-badge&logo=pytest&logoColor=D46489)
 
 **AI и нейросети**
 
-![LLM](https://img.shields.io/badge/LLM-251622?style=for-the-badge) ![MCP](https://img.shields.io/badge/MCP-251622?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-251622?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLM-251622?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDJsMi41IDcuNUwyMiAxMmwtNy41IDIuNUwxMiAyMmwtMi41LTcuNUwyIDEybDcuNS0yLjV6IiBmaWxsPSJub25lIiBzdHJva2U9IiNENDY0ODkiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4%3D) ![MCP](https://img.shields.io/badge/MCP-251622?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTcgNmwxMCA0TTcgMThsMTAtNCBNMyA0aDR2NEgzeiBNMyAxNmg0djRIM3ogTTE3IDloNHY2aC00eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDQ2NDg5IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-251622?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgNWgxOHYxNEgzeiBNNyA5bDMgMy0zIDNtNiAwaDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0NjQ4OSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D)
