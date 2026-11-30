@@ -18,7 +18,7 @@
 
 ### 📱 Application Development
 
-<img width="176" height="52" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-251622?style=for-the-badge&amp;logo=kotlin&amp;logoColor=D46489"> <img width="304" height="52" alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-251622?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=D46489">
+<img width="176" height="52" alt="Kotlin" src="https://img.shields.io/badge/Kotlin-251622?style=for-the-badge&amp;logo=kotlin&amp;logoColor=D46489"> <img width="304" height="52" alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-251622?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=D46489"> <img width="108" height="52" alt="C#" src="https://img.shields.io/badge/C%23-251622?style=for-the-badge">
 
 ### ⚙️ Infrastructure & Testing
 
@@ -27,3 +27,11 @@
 ### ✧ AI & LLM
 
 <img width="130" height="52" alt="LLM" src="https://img.shields.io/badge/LLM-251622?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDJsMi41IDcuNUwyMiAxMmwtNy41IDIuNUwxMiAyMmwtMi41LTcuNUwyIDEybDcuNS0yLjV6IiBmaWxsPSJub25lIiBzdHJva2U9IiNENDY0ODkiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L3N2Zz4%3D"> <img width="133" height="52" alt="MCP" src="https://img.shields.io/badge/MCP-251622?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTcgNmwxMCA0TTcgMThsMTAtNCBNMyA0aDR2NEgzeiBNMyAxNmg0djRIM3ogTTE3IDloNHY2aC00eiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjRDQ2NDg5IiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPC9zdmc%2B"> <img width="367" height="52" alt="Prompt Engineering" src="https://img.shields.io/badge/Prompt%20Engineering-251622?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTMgNWgxOHYxNEgzeiBNNyA5bDMgMy0zIDNtNiAwaDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0Q0NjQ4OSIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D">
+
+## 🩷 Thanks for stopping by!
+
+See you in the next commit ✨
+
+[![Follow on GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-D46489?style=for-the-badge&logo=github&logoColor=251622)](https://github.com/ArrrinaY)
+
+<img src="./assets/rose-footer.svg" width="100%" alt="">
