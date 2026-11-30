@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/arina-terminal-en.gif" width="640" alt="Arina — Full Stack Developer. Пиксельный персонаж и розовые звёзды в тёмном терминале.">
+  <img src="./assets/arina-terminal-loop.gif" width="640" alt="Arina — Full Stack Developer. Пиксельный персонаж и розовые звёзды в тёмном терминале.">
 </p>
 
 ## who am i
