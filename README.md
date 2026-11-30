@@ -1,4 +1,4 @@
-# Арина ✧
+<p align="center"><img src="./assets/arina-terminal.gif" width="780" alt="Арина — Full Stack Developer. Пиксельная блондинка с ноутбуком в чёрно-розовом терминале."></p>
 
 **Python-разработка · API, веб-интерфейсы и очереди**
 

@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="148" viewBox="0 0 520 148" role="img" aria-labelledby="title">
 <title id="title">InternshipService</title>
-<defs><linearGradient id="gloss" x2="1" y2="1"><stop stop-color="#ffc7da"/><stop offset="1" stop-color="#ffe9d7"/></linearGradient></defs>
-<rect x="1" y="1" width="518" height="146" rx="26" fill="url(#gloss)" stroke="#af5486" stroke-width="2"/>
-<path d="M385 1h80L356 147h-80Z" fill="#fff" opacity=".24"/>
-<path d="M444 1h27L362 147h-27Z" fill="#fff" opacity=".30"/>
-<path d="M459 25c1 24 6 29 30 30-24 1-29 6-30 30-1-24-6-29-30-30 24-1 29-6 30-30Zm-40 54c1 10 3 12 13 13-10 1-12 3-13 13-1-10-3-12-13-13 10-1 12-3 13-13Z" fill="#fff" stroke="#ab4b82" stroke-width="1.5"/>
-<text x="27" y="59" font-family="Georgia, serif" font-weight="700" font-size="31" fill="#3b1730">InternshipService</text>
-<text x="28" y="88" font-family="Arial, sans-serif" font-size="17" fill="#4d2842">Проект на C# в Yamatina</text>
-<text x="28" y="117" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#64274f">C#</text>
+<defs><linearGradient id="gloss" x2="1" y2="1"><stop stop-color="#4c2634"/><stop offset="1" stop-color="#090909"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="146" rx="26" fill="url(#gloss)" stroke="#D46489" stroke-width="2"/>
+<path d="M385 1h80L356 147h-80Z" fill="#fff" opacity=".10"/>
+<path d="M444 1h27L362 147h-27Z" fill="#fff" opacity=".14"/>
+<path d="M459 25c1 24 6 29 30 30-24 1-29 6-30 30-1-24-6-29-30-30 24-1 29-6 30-30Zm-40 54c1 10 3 12 13 13-10 1-12 3-13 13-1-10-3-12-13-13 10-1 12-3 13-13Z" fill="#fff" stroke="#D46489" stroke-width="1.5"/>
+<text x="27" y="59" font-family="Georgia, serif" font-weight="700" font-size="31" fill="#ffe5f1">InternshipService</text>
+<text x="28" y="88" font-family="Arial, sans-serif" font-size="17" fill="#f8c5d8">Проект на C# в Yamatina</text>
+<text x="28" y="117" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#ee9ebd">C#</text>
 </svg>
